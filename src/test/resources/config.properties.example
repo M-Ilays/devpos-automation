@@ -1,0 +1,15 @@
+# Copy this file to config.properties and fill in local values.
+# config.properties is gitignored and should not be committed.
+
+# Application Configuration
+app.url=http://your-server:port
+app.login.url=http://your-server:port/login
+app.dashboard.url=http://your-server:port/dashboard
+
+# Test Credentials
+app.username=your-username@example.com
+app.password=your-password
+
+# Default Values
+default.reorder.level=10
+default.supplier=Default Supplier

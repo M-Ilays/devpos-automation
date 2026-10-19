@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DEVPOS Automation Suite">
+    
+    <!-- Original Test (without Page Object Model) -->
+    <test name="DEVPOS Login Test - Original">
+        <classes>
+            <class name="com.devtechfusion.LoginTest"/>
+        </classes>
+    </test>
+    
+    <!-- New Test with Page Object Model -->
+    <test name="DEVPOS Login Test - Page Object Model">
+        <classes>
+            <class name="com.devtechfusion.LoginTestPOM"/>
+        </classes>
+    </test>
+    
+</suite>

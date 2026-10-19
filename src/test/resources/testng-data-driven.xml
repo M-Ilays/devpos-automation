@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="DEVPOS Automation Suite" parallel="false" verbose="1">
+    
+    <test name="Brand Data-Driven Tests">
+        <classes>
+            <class name="com.devtechfusion.BrandDataDrivenTest"/>
+        </classes>
+    </test>
+    
+    <test name="Product Data-Driven Tests">
+        <classes>
+            <class name="com.devtechfusion.ProductDataDrivenTest"/>
+        </classes>
+    </test>
+    
+    <test name="Warehouse Data-Driven Tests">
+        <classes>
+            <class name="com.devtechfusion.WarehouseDataDrivenTest"/>
+        </classes>
+    </test>
+    
+    <test name="Adjustment (Stock-In) Data-Driven Tests">
+        <classes>
+            <class name="com.devtechfusion.AdjustmentDataDrivenTest"/>
+        </classes>
+    </test>
+    
+    <test name="Stock-Out Data-Driven Tests">
+        <classes>
+            <class name="com.devtechfusion.StockOutDataDrivenTest"/>
+        </classes>
+    </test>
+    
+    <test name="Stock Transfer Data-Driven Tests">
+        <classes>
+            <class name="com.devtechfusion.StockTransferDataDrivenTest"/>
+        </classes>
+    </test>
+    
+    <test name="Customer Data-Driven Tests">
+        <classes>
+            <class name="com.devtechfusion.CustomerDataDrivenTest"/>
+        </classes>
+    </test>
+    
+    <!-- Login tests excluded from main suite since they logout/login and break the shared session -->
+    <!-- Run separately using testng.xml if needed -->
+    <!--
+    <test name="Login Data-Driven Tests">
+        <classes>
+            <class name="com.devtechfusion.LoginDataDrivenTest"/>
+        </classes>
+    </test>
+    -->
+    
+</suite>
